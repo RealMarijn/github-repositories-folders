@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitHub Repo Folders</title>
+    <style>
+      :root{
+        --bg: #0d1117;
+        --fg: #c9d1d9;
+        --muted: #161b22;
+        --border: #30363d;
+      }
+      html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font: 13px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji; }
+      .wrap { padding: 12px; min-width: 280px; }
+      h1 { font-size: 14px; margin: 0 0 8px 0; }
+      .card { border: 1px solid var(--border); background: var(--muted); border-radius: 6px; padding: 10px; margin-bottom: 10px; }
+      button { background: transparent; color: var(--fg); border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+      button:hover { background: #1f242b; }
+      .row { display: flex; gap: 8px; align-items: center; }
+      input[type="file"] { color: var(--fg); }
+      .note { color: #8b949e; font-size: 12px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>GitHub Repository Folders</h1>
+      <div class="card">
+        <div class="row">
+          <span>Opening Manager page…</span>
+          <button id="openOptions">Open manually</button>
+        </div>
+        <div class="note" style="margin-top:6px;">
+          The Manager page opens in a new tab because Firefox closes this popup when file dialogs appear.
+        </div>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+  </html>

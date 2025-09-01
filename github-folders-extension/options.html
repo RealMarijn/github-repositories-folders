@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitHub Repo Folders - Manager</title>
+    <style>
+      :root{ --bg:#0d1117; --fg:#c9d1d9; --muted:#161b22; --border:#30363d; }
+      html, body { margin:0; padding:0; background:var(--bg); color:var(--fg); font: 14px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial; }
+      .wrap { max-width: 720px; margin: 24px auto; padding: 0 16px; }
+      h1 { margin: 0 0 12px 0; font-size: 18px; }
+      .card { border:1px solid var(--border); background:var(--muted); border-radius:8px; padding:16px; margin: 12px 0; }
+      button { background:transparent; color:var(--fg); border:1px solid var(--border); border-radius:6px; padding:8px 12px; cursor:pointer; }
+      button:hover { background:#1f242b; }
+      .row { display:flex; gap:10px; align-items:center; }
+      input[type=file]{ color:var(--fg); }
+      .note{ color:#8b949e; }
+      pre { background:#0b0f14; color:#9fb3c8; padding:10px; border-radius:6px; overflow:auto; max-height:200px; border: 1px solid var(--border); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>GitHub Repository Folders - Manager</h1>
+      <div class="card">
+        <div class="row">
+          <label style="display:flex; align-items:center; gap:8px;">
+            <input type="checkbox" id="syncToggle" />
+            Enable Firefox Sync (sync settings across devices)
+          </label>
+        </div>
+        <div class="note" style="margin-top:6px;">When enabled, settings are saved to both local and Firefox Sync storage. Existing device settings win on conflicts.</div>
+      </div>
+      <div class="card">
+        <div class="row">
+          <button id="exportBtn">Export settings</button>
+          <span class="note">Downloads JSON with all usernames’ folders and repo assignments</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row" style="justify-content: space-between;">
+          <input id="importFile" type="file" accept="application/json" />
+          <button id="importBtn">Import</button>
+        </div>
+        <div class="note" style="margin-top:8px;">Import merges per username; your current device’s settings take precedence on conflicts.</div>
+      </div>
+      <div class="card">
+        <div class="row"><button id="viewData">Preview current data</button></div>
+        <pre id="dataView" hidden></pre>
+      </div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+  </html>
