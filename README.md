@@ -1,7 +1,7 @@
-# GitHub Repository Folders FF Extension
-Firefox extension to organize repositories on GitHub's Repositories tab into folders.
+# GitHub Repository Folders Firefox Extension
+A Firefox extension to organize repositories on GitHub's Repositories tab into folders.
 
-The firefox extension can be found here: https://addons.mozilla.org/en-US/firefox/addon/github-repository-folders/
+The Firefox extension can be found here: https://addons.mozilla.org/en-US/firefox/addon/github-repository-folders/
 
 ## Key features
 - Per-GitHub-user storage (each viewed profile has its own folders)
